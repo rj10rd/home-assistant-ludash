@@ -1,0 +1,31 @@
+configuration:
+  encryption_key:
+    name: Credential Encryption Key
+    description: >-
+      Encryption key used to secure stored SSH credentials. Leave blank to
+      auto-generate and persist one in /data/.ha_encryption_key. Do not change
+      after adding systems, or saved credentials will need to be re-entered.
+  secret_key:
+    name: Session Signing Key
+    description: >-
+      Secret used to sign login session tokens. Leave blank to auto-generate and
+      persist one automatically.
+  log_level:
+    name: Log Level
+    description: >-
+      Server logging verbosity (error, warn, info, debug, trace).
+  min_schedule_interval_minutes:
+    name: Minimum Schedule Interval (minutes)
+    description: >-
+      Minimum allowed interval in minutes for automated update check schedules
+      (default 5).
+  base_url:
+    name: Public Base URL
+    description: >-
+      Optional base URL (e.g. https://ludash.example.com) used for OIDC
+      redirect URIs when behind a reverse proxy.
+  trust_proxy:
+    name: Trust Reverse Proxy Headers
+    description: >-
+      Enable if accessing Ludash behind a reverse proxy that forwards
+      X-Forwarded-* headers.
