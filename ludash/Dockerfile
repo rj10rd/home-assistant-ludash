@@ -1,4 +1,4 @@
-FROM ghcr.io/theduffman85/linux-update-dashboard:2026.12.16
+FROM ghcr.io/theduffman85/linux-update-dashboard:2026.12.17
 
 RUN apt-get update && apt-get install -y --no-install-recommends jq nginx \
     && rm -f /etc/nginx/sites-enabled/default \
