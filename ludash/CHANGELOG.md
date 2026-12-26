@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.18
+
+- Update Ludash base image to [`2026.12.18`](https://github.com/TheDuffman85/linux-update-dashboard/releases/tag/2026.12.18).
+
 ## 2026.12.17
 
 - Update Ludash base image to [`2026.12.17`](https://github.com/TheDuffman85/linux-update-dashboard/releases/tag/2026.12.17).

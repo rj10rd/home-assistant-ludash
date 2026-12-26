@@ -1,5 +1,5 @@
 name: "Linux Update Dashboard (Ludash)"
-version: "2026.12.17"
+version: "2026.12.18"
 slug: "ludash"
 description: "Monitor and manage package and container updates across your Linux, OpenWrt, and FreeBSD hosts over SSH"
 url: "https://github.com/TheDuffman85/linux-update-dashboard"
